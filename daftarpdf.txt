@@ -1,0 +1,4 @@
+./project1/marketing/archives/penjualan.pdf
+./project1/marketing/documents/penjualan.pdf
+./project1/HR/archives/jadwal_HR.pdf
+./project1/HR/documents/jadwal_HR.pdf
